@@ -333,6 +333,10 @@ u-sidebar li > button:has(+ .u-menu:popover-open) {
     grid-row: 1 / -1;
   }
 
+  .u-app-shell > u-sidebar { z-index: 1; }
+
+  .u-app-shell > main { isolation: isolate; }
+
   /* Icons hold their place while the column folds, so the rail lines up from the start instead of centring. */
   u-sidebar:has(> div:first-child > button[aria-expanded="false"]) {
     align-items: flex-start;

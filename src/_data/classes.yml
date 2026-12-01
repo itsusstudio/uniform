@@ -325,12 +325,83 @@
   group: Components
   page: /components/badge/
   variant: true
-  description: Ink. Marks the chosen or default item in a list of choices, like the default copy in a print menu.
+  description: Ink. With `u-badge-outline`, marks the chosen or default item in a list, like the default copy in a print menu.
+
+- name: u-badge-grey
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Grey, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-brown
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Brown, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-red
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Red, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-orange
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Orange, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-yellow
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Yellow, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-lime
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Lime, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-green
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Green, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-teal
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Teal, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-blue
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Blue, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-purple
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Purple, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
+
+- name: u-badge-pink
+  group: Components
+  page: /components/badge/
+  variant: true
+  description: Pink, a colour people pick themselves, like the colour of a job status. Carries no meaning of its own.
 
 - name: u-badge-strong
   group: Components
   page: /components/badge/
   description: Fills the badge with its colour, for one fact that needs attention, like "Card declined". Never in a list of records.
+
+- name: u-badge-outline
+  group: Components
+  page: /components/badge/
+  description: Draws the badge as a pill with a thin edge in its colour, for a quiet label at the end of a row, like Default beside a business's first status. Pair it with `u-badge-ink`.
 
 - name: u-badge-sm
   group: Components

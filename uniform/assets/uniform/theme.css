@@ -145,6 +145,20 @@
 
   --color-automation: light-dark(#6d43b0, #b598e0);
   --text-color-on-automation: light-dark(#ffffff, #131311);
+
+  --color-pick-grey: light-dark(#696969, #b7b7b7);
+  --color-pick-brown: light-dark(#885e41, #d4af96);
+  --color-pick-red: light-dark(#af3d36, #fb988d);
+  --color-pick-orange: light-dark(#a74a04, #f2a177);
+  --color-pick-yellow: light-dark(#f0c543, #edc658);
+  --color-pick-lime: light-dark(#b3dc5e, #b5db6d);
+  --color-pick-green: light-dark(#287c42, #8ac997);
+  --color-pick-teal: light-dark(#007980, #76c7cc);
+  --color-pick-blue: light-dark(#3d63be, #92b6ff);
+  --color-pick-purple: light-dark(#7750b1, #c3a5f9);
+  --color-pick-pink: light-dark(#a53c75, #f197c2);
+  --text-color-on-pick: light-dark(#ffffff, #131311);
+  --text-color-on-pick-bright: #131311;
 }
 
 @layer base {

@@ -45,6 +45,23 @@ States in a list get the square and word. A danger badge's word is red too, like
 <span class="u-badge u-badge-danger u-badge-sm">Text not delivered</span>
 </div>
 <div class="flex flex-wrap items-center gap-2">
+<span class="u-badge u-badge-grey u-badge-strong">Received</span>
+<span class="u-badge u-badge-brown u-badge-strong">Sent to setter</span>
+<span class="u-badge u-badge-red u-badge-strong">Rush</span>
+<span class="u-badge u-badge-orange u-badge-strong">Quote sent</span>
+<span class="u-badge u-badge-yellow u-badge-strong">Waiting on parts</span>
+<span class="u-badge u-badge-lime u-badge-strong">Polishing</span>
+<span class="u-badge u-badge-green u-badge-strong">Picked up</span>
+<span class="u-badge u-badge-teal u-badge-strong">Ready for pickup</span>
+<span class="u-badge u-badge-blue u-badge-strong">On the bench</span>
+<span class="u-badge u-badge-purple u-badge-strong">Pending pickup</span>
+<span class="u-badge u-badge-pink u-badge-strong">VIP client</span>
+<span class="u-badge u-badge-ink u-badge-strong">Archived</span>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="u-badge u-badge-ink u-badge-outline">Default</span>
+</div>
+<div class="flex flex-wrap items-center gap-2">
 <span class="u-badge u-badge-info u-badge-strong u-badge-lg">At the bench</span>
 <span class="u-btn u-btn-outline">Edit</span>
 </div>
@@ -59,6 +76,9 @@ team sees. The badge sizes the icon to its text.
 
 Add `u-badge-sm` to a badge that sits beside small text, like a template's
 language or a failed delivery on a timeline event. It works quiet or strong.
+
+Add `u-badge-outline` for a quiet label at the end of a row, like Default beside
+the status new jobs start in. Pair it with `u-badge-ink`.
 
 Add `u-badge-lg` to a strong badge that heads a page, like the status button at
 the top of a job. It takes the height of the buttons beside it.
@@ -123,6 +143,9 @@ One state, one colour
 | Waiting, close to a deadline | Yellow | `u-badge-warning` |
 | Done, paid, approved | Pine | `u-badge-success` |
 | Draft, cancelled | Grey | `u-badge-neutral` |
+
+Picked colours
+: When people name their own states, like a business's job statuses, let them pick from the eleven colour classes, `u-badge-grey` to `u-badge-pink`, plus `u-badge-ink`. They carry no meaning, so use them only for a colour someone chose. Each passes 4.5:1 strong, in light and dark.
 
 Strong only when it changes a decision
 : Use `u-badge-strong` for one fact that needs action or attention, like a declined card. A list of records always uses the quiet badge.

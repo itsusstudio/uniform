@@ -3016,9 +3016,10 @@ define("u-search", class extends UniformElement {
       if (!event) option.click()
     }
 
-    const open = () => {
+    // An opener can start on one kind's chip, like a settings search that opens on Settings.
+    const open = (startKind = "all") => {
       levels = []
-      kind = "all"
+      kind = startKind
       crumb.hidden = true
       crumb.textContent = ""
       if (!results.querySelector("[role='option'], .u-search-empty")) results.replaceChildren(placeholder())
@@ -3030,13 +3031,14 @@ define("u-search", class extends UniformElement {
       load()
     }
 
-    trigger.addEventListener("click", open, { signal })
+    trigger.addEventListener("click", () => open(), { signal })
     // Another button can open this search by pointing at its id, like a search icon in a phone header.
     if (this.id) {
       document.addEventListener("click", (event) => {
-        if (!event.target.closest(`[data-u-search-opener="${this.id}"]`)) return
+        const opener = event.target.closest(`[data-u-search-opener="${this.id}"]`)
+        if (!opener) return
         event.preventDefault()
-        open()
+        open(opener.dataset.uSearchKind || "all")
       }, { signal })
     }
     panel.addEventListener("close", () => {

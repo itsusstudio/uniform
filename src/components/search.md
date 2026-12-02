@@ -51,7 +51,11 @@ exactly what clicking it would.
   shared computer. Picks are kept in the browser.
 - Another button can open the panel by naming its id:
   `data-u-search-opener="global-search"`. A phone header's search icon works
-  this way.
+  this way. Add `data-u-search-kind` to open on one filter chip, like a
+  settings page's search that opens on Settings.
+- Add `u-search-trigger-field` to a trigger that sits above a list instead of
+  among sidebar links, so it reads as a search field: it gets a text field's
+  outline.
 
 ## What the server sends
 

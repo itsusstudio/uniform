@@ -478,6 +478,11 @@
   page: /components/search/
   description: The search field in a sidebar that opens a `u-search` panel. Styled like a nav link, with its shortcut on the right.
 
+- name: u-search-trigger-field
+  group: Components
+  page: /components/search/
+  description: Draws a `u-search-trigger` as a text field, for a search that sits above a list, like a settings page's nav.
+
 - name: u-search-panel
   group: Components
   page: /components/search/

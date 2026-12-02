@@ -21,6 +21,18 @@ u-search { display: block; }
 
 .u-search-trigger:hover { background: color-mix(in srgb, var(--text-color-default) 3%, transparent); }
 
+/* Drawn as a text field, for a search that sits above a list rather than in the sidebar's links. */
+.u-search-trigger-field {
+  height: var(--spacing-control);
+  min-height: 0;
+  border: 1px solid var(--border-color-input);
+  border-radius: var(--radius-surface);
+  background: var(--background-color-surface);
+  color: var(--text-color-muted);
+}
+
+.u-search-trigger-field:hover { background: var(--background-color-surface); border-color: var(--text-color-muted); }
+
 .u-search-trigger::before {
   content: "";
   flex: none;

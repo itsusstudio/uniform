@@ -83,4 +83,23 @@
   --u-banner-bg: var(--color-success);
   --u-banner-text: var(--text-color-on-success);
 }
+
+/* The dark theme's pale primary fill washes out on a coloured banner, so there the button takes the banner's own
+   colours, inverted. */
+.u-banner:not(.u-banner-neutral) .u-btn-primary {
+  border-color: light-dark(var(--background-color-primary), var(--u-banner-text, var(--background-color-primary)));
+  background: light-dark(var(--background-color-primary), var(--u-banner-text, var(--background-color-primary)));
+  color: light-dark(var(--background-color-surface), var(--u-banner-bg, var(--background-color-surface)));
+}
+
+.u-banner:not(.u-banner-neutral) .u-btn-primary:not(:disabled, [aria-disabled="true"]):hover {
+  border-color: light-dark(
+    color-mix(in oklab, var(--background-color-primary) 85%, var(--background-color-surface)),
+    color-mix(in oklab, var(--u-banner-text, var(--background-color-primary)) 85%, var(--u-banner-bg, transparent))
+  );
+  background: light-dark(
+    color-mix(in oklab, var(--background-color-primary) 85%, var(--background-color-surface)),
+    color-mix(in oklab, var(--u-banner-text, var(--background-color-primary)) 85%, var(--u-banner-bg, transparent))
+  );
+}
 }

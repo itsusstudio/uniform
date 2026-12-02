@@ -49,8 +49,8 @@
   gap: --spacing(6);
   width: 100%;
   max-width: calc(var(--container-form) + 2 * var(--spacing-edge));
-  margin-inline: auto;
-  padding: --spacing(24) var(--spacing-edge) --spacing(12);
+  margin: auto;
+  padding: --spacing(12) var(--spacing-edge);
   box-sizing: border-box;
 }
 
@@ -60,13 +60,12 @@
   width: 100%;
   max-width: var(--container-page);
   margin-inline: auto;
-  margin-top: auto;
   padding: --spacing(6) var(--spacing-edge) calc(--spacing(6) + env(safe-area-inset-bottom));
 }
 
 @media (width < --theme(--breakpoint-sm)) {
   .u-setup-shell > header > ol { width: 4.5rem; }
 
-  .u-setup-shell > main { padding-top: --spacing(12); }
+  .u-setup-shell > main { margin-top: 0; }
 }
 }

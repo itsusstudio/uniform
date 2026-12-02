@@ -48,10 +48,10 @@ works. If people would look for it in Settings, it's a switch.
 </div>
 
 Not pressed
-: An ink outline.
+: A soft paper fill, no outline, regular weight.
 
 Pressed
-: Ink fill, light text.
+: Ink fill, light text, medium weight.
 
 Picked, with a checkbox inside
 : Ink fill and a check mark, so a row of chips that takes several picks reads differently from one that takes a single pick.
@@ -130,7 +130,7 @@ Keyboard
 : Space or Enter presses a toggle button. The focus ring shows on the pill you're on.
 
 More than colour
-: Pressed is a solid fill and not pressed is an outline, which reads in greyscale and in high contrast mode.
+: Pressed is a solid ink fill and not pressed a soft one, so the two read apart in greyscale. In high contrast mode the fills drop away, so not pressed keeps an outline there.
 
 ## Rules
 

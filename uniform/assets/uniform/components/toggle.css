@@ -7,13 +7,13 @@
   gap: --spacing(2);
   min-height: var(--spacing-control);
   padding: 0 --spacing(4);
-  border: 1px solid var(--text-color-default);
+  border: 1px solid transparent;
   border-radius: var(--radius-pill);
-  background: transparent;
+  background: var(--background-color-paper);
   color: var(--text-color-default);
   font: inherit;
   font-size: var(--text-small);
-  font-weight: 500;
+  font-weight: 400;
   white-space: nowrap;
   cursor: pointer;
 }
@@ -25,6 +25,7 @@
 .u-toggle:is([aria-pressed="true"], :has(> input:checked)) {
   background: var(--text-color-default);
   color: var(--background-color-surface);
+  font-weight: 500;
 }
 
 .u-toggle:has(> input[type="checkbox"]:checked)::before {
@@ -66,8 +67,7 @@
 }
 
 .u-toggle:is(:disabled, :has(> input:disabled)) {
-  border-color: var(--border-color-input);
-  background: transparent;
+  background: var(--background-color-paper);
   color: var(--border-color-input);
   cursor: not-allowed;
 }
@@ -158,6 +158,8 @@
 .u-toggle-group:not(:has(> label > input:enabled)) > label + label { border-color: var(--border-color-input); }
 
 @media (forced-colors: active) {
+  .u-toggle { border-color: CanvasText; }
+
   .u-toggle:is([aria-pressed="true"], :has(> input:checked)),
   .u-toggle-group > label:has(> input:checked) {
     forced-color-adjust: none;

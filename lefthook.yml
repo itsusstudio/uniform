@@ -14,3 +14,8 @@ pre-commit:
     herb:
       glob: "*.erb"
       run: mise exec -- herb-lint --simple {staged_files}
+
+commit-msg:
+  scripts:
+    "body-length.sh":
+      runner: bash

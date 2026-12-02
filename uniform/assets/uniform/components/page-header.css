@@ -74,6 +74,10 @@
     padding-block: var(--u-page-header-pull) --spacing(4);
     background: var(--background-color-page);
     container: u-page-header / scroll-state;
+    /* Paints the page colour a little past the column so a floating shadow scrolling underneath stays hidden. It stays narrower than the gap to a side nav. */
+    --u-page-header-bleed: --spacing(10);
+    box-shadow: 0 0 0 var(--u-page-header-bleed) var(--background-color-page);
+    clip-path: inset(0 calc(var(--u-page-header-bleed) * -1));
   }
 
   .u-page-header-sticky::after {

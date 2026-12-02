@@ -22,7 +22,7 @@
 
 :is(.u-list > li:not(:has(> .u-list-item)), .u-list-item) > :is(.u-icon, .u-btn, .u-badge) { flex: none; }
 
-:is(.u-list > li:not(:has(> .u-list-item)), .u-list-item) > :is(.u-meta, .u-btn, .u-btn-close, .u-actions, .u-badge, button:not(.u-list-handle)):not(:is(.u-meta, .u-btn, .u-btn-close, .u-actions, .u-badge, button:not(.u-list-handle)) ~ *) { margin-inline-start: auto; }
+:is(.u-list > li:not(:has(> .u-list-item)), .u-list-item) > :is(.u-meta, .u-btn, .u-btn-close, .u-actions, .u-badge, .u-tooltip, button:not(.u-list-handle)):not(:is(.u-meta, .u-btn, .u-btn-close, .u-actions, .u-badge, .u-tooltip, button:not(.u-list-handle)) ~ *) { margin-inline-start: auto; }
 
 :is(.u-list > li:not(:has(> .u-list-item)), .u-list-item) > div { min-width: 0; }
 

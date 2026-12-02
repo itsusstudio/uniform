@@ -21,8 +21,9 @@ A button runs an action, like saving or sending. To go to another page, use a [l
 <span class="u-btn u-btn-outline u-btn-lg">See pricing</span>
 </div>
 
-Use `u-btn-lg` for a marketing site's main call to action, next to a hero or
-section headline. Never use it in an app.
+Use `u-btn-lg` for a page's main call to action when it needs more weight,
+like a hero or the submit button of a [setup shell](/components/setup-shell/)
+step, where it matches the height of [choice pills](/components/choice-card/).
 
 ## Small
 
@@ -152,11 +153,11 @@ Disabled
 
 ## Rules
 
-One size in apps
-: Every button in an app is as tall as a text field, so they line up. Show what matters with the variant, never by making a button bigger.
+One size beside fields
+: A button next to text fields is as tall as they are, so they line up. Show what matters with the variant, never by making a button bigger.
 
-Large only for a site's main call to action
-: On a marketing site, the hero and the closing section can use `u-btn-lg`, so the button holds its own next to big headlines. Use one per section, and never in the site header.
+Large only for a page's main call to action
+: A hero, a closing section or a setup step can use `u-btn-lg`, so the button holds its own next to big headlines or choice pills. Use one per section, and never in a header.
 
 One primary per part of the page
 : Each form, card or dialog has at most one primary button. Everything next to it is outline or ghost.

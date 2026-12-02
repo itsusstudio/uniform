@@ -208,8 +208,7 @@
 - name: u-btn-lg
   group: Components
   page: /components/button/
-  scope: sites
-  description: The large button, 48px tall, for a site's main call to action. Add it alongside a variant.
+  description: The large button, 48px tall, for a page's main call to action. Add it alongside a variant.
 
 - name: u-btn-primary
   group: Components
@@ -275,6 +274,11 @@
   group: Components
   page: /components/checkbox/
   description: A muted line under the words.
+
+- name: u-choice-pills
+  group: Components
+  page: /components/checkbox/
+  description: Around `u-checkbox` or `u-radio` labels, to show each option as a 48px pill with an optional number key at the end. For one question per page.
 
 - name: u-fieldset
   group: Components

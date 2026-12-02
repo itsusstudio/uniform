@@ -59,4 +59,35 @@
   opacity: 0.6;
   cursor: not-allowed;
 }
+.u-choice-pills {
+  display: flex;
+  flex-direction: column;
+  gap: --spacing(3);
+}
+
+.u-choice-pills > :is(.u-checkbox, .u-radio) {
+  grid-template-columns: 16px minmax(0, 1fr) auto;
+  column-gap: --spacing(3);
+  min-height: --spacing(12);
+  padding: --spacing(2) --spacing(4) --spacing(2) --spacing(5);
+  border: 1px solid var(--border-color-input);
+  border-radius: var(--radius-pill);
+  background: var(--background-color-surface);
+}
+
+.u-choice-pills > :is(.u-checkbox, .u-radio) > .u-kbd-group { grid-column: 3; }
+
+.u-choice-pills > :is(.u-checkbox, .u-radio):hover { border-color: var(--text-color-muted); }
+
+.u-choice-pills > :is(.u-checkbox, .u-radio):has(> input:checked) {
+  border-color: var(--background-color-ink);
+  box-shadow: 0 0 0 1px var(--background-color-ink);
+}
+
+.u-choice-pills > :is(.u-checkbox, .u-radio):has(> input:focus-visible) {
+  outline: 2px solid var(--color-info);
+  outline-offset: 2px;
+}
+
+.u-choice-pills > :is(.u-checkbox, .u-radio) > input:focus-visible { outline: none; }
 }

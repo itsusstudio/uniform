@@ -67,6 +67,27 @@ part of it ticked. Set it in JavaScript: `checkbox.indeterminate = true`.
 
 Put the input first, inside the label. A hint goes in `u-checkbox-hint`.
 
+## As pills
+
+<div class="u-choice-pills" style="max-width: 24rem">
+  <label class="u-checkbox"><input type="checkbox" checked> Jewelry repair <kbd class="u-kbd-group" aria-hidden="true"><kbd class="u-kbd">1</kbd></kbd></label>
+  <label class="u-checkbox"><input type="checkbox"> Watch repair <kbd class="u-kbd-group" aria-hidden="true"><kbd class="u-kbd">2</kbd></kbd></label>
+</div>
+
+For a short question asked one page at a time, like the steps of a [setup shell](/components/setup-shell/), put the labels in `u-choice-pills`. Each option becomes a 48px pill, outlined in ink once picked. It works the same with [radio buttons](/components/radio/). Give each input a number key with `data-u-hotkey`, and show it with `uniform_kbd` at the end of the label. Pair it with a `u-btn-lg` submit button, so both are the same height.
+
+```erb
+<div class="u-choice-pills">
+  <%% presets.each.with_index(1) do |preset, number| %>
+    <label class="u-checkbox">
+      <%%= check_box_tag "presets[]", preset.key, picked.include?(preset.key), data: {u_hotkey: number.to_s} %>
+      <%%= preset.name %>
+      <%%= uniform_kbd number.to_s %>
+    </label>
+  <%% end %>
+</div>
+```
+
 ## Parts
 
 <%= render "classes", classes_page: "/components/checkbox/" %>

@@ -228,6 +228,9 @@ Real list
 Actions name the row
 : A button that repeats on every row says which row it's for, like "Text Ana", or has an `aria-label` that does.
 
+Every drag has a click
+: A `u-list-handle` that can be dragged is a button. A click, a tap, Enter or Space opens a [menu](/components/menu/) of moves (up, down, to the top, to the bottom), and the Up and Down arrow keys move the row one place. Draw each move with its arrow icon.
+
 ## Rules
 
 One action per row

@@ -50,6 +50,10 @@
   border-bottom: 1px solid var(--border-color-divider);
 }
 
+.u-card > header:has(> .u-card-tabs > a) + .u-card-content {
+  padding-top: var(--u-card-padding, calc(var(--spacing) * 6));
+}
+
 .u-card > header > :has(> [data-u-select-all]) { align-self: center; }
 
 .u-card-tabs {

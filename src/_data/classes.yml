@@ -881,7 +881,7 @@
 - name: u-auth-shell
   group: Page frame
   page: /components/auth-shell/
-  description: "The frame around sign-in and sign-up screens, split from 1024px wide into the form on the left third and an ink poster with the name and a two-line blurb on the right two thirds. Inside it, in order: a `<header>` with the app name in `u-wordmark` and a `<p class=\"text-section-title font-headline\">` blurb, the `<main>` with the form, and an optional `<footer>` for terms and privacy links."
+  description: "The frame around sign-in and sign-up screens, split from 1024px wide into an ink poster with a two-line blurb on the left two thirds and the form, centred, on the right third. Inside it, in order: an optional `u-auth-shell-language` form, a `u-auth-shell-wordmark` link, optional `u-auth-shell-poster` art, a `<header>` with the app name in `u-wordmark` and a `<p class=\"text-hero font-headline\">` blurb, the `<main>` with the form, and an optional `<footer>` for terms and privacy links."
 
 - name: u-setup-shell
   group: Page frame

@@ -265,6 +265,11 @@
   page: /components/card/
   description: The padded body, with 24px between what's inside it.
 
+- name: u-empty
+  group: Components
+  page: /components/empty/
+  description: A list's card before its first record, centred, with 96px above and below. It holds a `u-icon` drawn in a paper circle, an `<hgroup>` and a `u-actions`, each straight inside it.
+
 - name: u-checkbox
   group: Components
   page: /components/checkbox/

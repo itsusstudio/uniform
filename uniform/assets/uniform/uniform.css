@@ -57,6 +57,7 @@
 @import "./components/avatar.css";
 @import "./components/input-colour.css";
 @import "./components/dropzone.css";
+@import "./components/empty.css";
 @import "./components/popover.css";
 @import "./components/shimmer.css";
 @import "./components/spinner.css";

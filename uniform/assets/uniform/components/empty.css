@@ -1,0 +1,29 @@
+@layer components {
+.u-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: --spacing(4);
+  padding: --spacing(24) var(--u-card-padding, --spacing(6));
+  text-align: center;
+}
+
+.u-empty > .u-icon {
+  box-sizing: content-box;
+  width: --spacing(6);
+  height: --spacing(6);
+  padding: --spacing(4);
+  border-radius: var(--radius-pill);
+  background: var(--background-color-paper);
+}
+
+.u-empty > hgroup { align-items: center; }
+
+.u-empty > hgroup > p { text-wrap: balance; }
+
+.u-empty > .u-actions {
+  justify-content: center;
+  gap: --spacing(5);
+  margin-top: --spacing(2);
+}
+}

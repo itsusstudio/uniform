@@ -195,6 +195,12 @@
   variant: true
   description: Something important finished. Pine with white text. Most successes are a [toast](/components/toast/) instead.
 
+- name: u-banner-upsell
+  group: Components
+  page: /components/banner/
+  variant: true
+  description: A limit a higher plan lifts, with a way to upgrade. Pink with white text. Never for anything else, so pink always means upgrade.
+
 - name: u-btn
   group: Components
   page: /components/button/

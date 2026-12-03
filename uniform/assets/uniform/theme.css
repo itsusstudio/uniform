@@ -146,6 +146,10 @@
   --color-automation: light-dark(#6d43b0, #b598e0);
   --text-color-on-automation: light-dark(#ffffff, #131311);
 
+  /* Only for what a higher plan unlocks, so pink always means "upgrade". */
+  --color-upsell: light-dark(#a53c75, #f197c2);
+  --text-color-on-upsell: light-dark(#ffffff, #131311);
+
   --color-pick-grey: light-dark(#696969, #b7b7b7);
   --color-pick-brown: light-dark(#885e41, #d4af96);
   --color-pick-red: light-dark(#af3d36, #fb988d);

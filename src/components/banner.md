@@ -15,6 +15,7 @@ A banner holds a message for everyone on the page, like an announcement or an ac
 <%= render "examples/banner", variant: "warning", title: "Your card expires on Nov 30", body: "Update it before then so texts keep sending.", action: "Update card" %>
 <%= render "examples/banner", variant: "danger", title: "Texts aren’t sending", body: "Your phone number was rejected by the carrier. Nothing has been sent since 9:14am.", action: "Fix your number" %>
 <%= render "examples/banner", variant: "success", title: "Your shop is live", body: "Customers can now check on their repairs with the link in each text.", action: nil %>
+<%= render "examples/banner", variant: "upsell", title: "You’ve used all 250 texts this month", body: "Updates go by email until your texts reset in 29 days.", action: "Upgrade for higher limits" %>
 </div>
 
 <%= render "classes", classes_page: "/components/banner/", classes_variants: true %>

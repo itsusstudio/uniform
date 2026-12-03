@@ -84,6 +84,11 @@
   --u-banner-text: var(--text-color-on-success);
 }
 
+.u-banner-upsell {
+  --u-banner-bg: var(--color-upsell);
+  --u-banner-text: var(--text-color-on-upsell);
+}
+
 /* The dark theme's pale primary fill washes out on a coloured banner, so there the button takes the banner's own
    colours, inverted. */
 .u-banner:not(.u-banner-neutral) .u-btn-primary {

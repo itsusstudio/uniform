@@ -100,6 +100,13 @@
     pointer-events: none;
   }
 
+  .u-auth-shell > .u-auth-shell-poster > * {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
   .u-auth-shell > header + * { justify-content: center; }
 }
 
